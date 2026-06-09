@@ -18,20 +18,31 @@ pip install -r requirements.txt
 ollama pull gemma3:4b
 ```
 
+## Validate your Python version
+
+This tool requires Python 3.10+. Check which command works in your shell:
+
+```bash
+python --version    # may show Python 2.x on some systems
+python3 --version   # guaranteed Python 3 on macOS/Linux
+```
+
+Use whichever resolves to 3.10 or higher in the commands below.
+
 ## Usage
 
 ```bash
 # Single file
-python token_counter.py agent.py --model gemma3:4b
+python3 token_counter.py agent.py --model gemma3:4b
 
 # Multiple models side by side
-python token_counter.py agent.py --model gemma3:4b gemma3:12b llama3.2
+python3 token_counter.py agent.py --model gemma3:4b gemma3:12b llama3.2
 
 # Multiple files
-python token_counter.py agent.py prompts.py --model gemma3:4b
+python3 token_counter.py agent.py prompts.py --model gemma3:4b
 
 # Pipe raw text
-echo "your prompt here" | python token_counter.py --model gemma3:4b
+echo "your prompt here" | python3 token_counter.py --model gemma3:4b
 ```
 
 ## Notes
